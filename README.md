@@ -1,82 +1,146 @@
-# Foody [![Tweet](https://img.shields.io/twitter/url/http/shields.io.svg?style=social&logo=twitter)](https://twitter.com/intent/tweet?text=Check%20out%20this%20amazing%20android%20application.%20It%20helps%20you%20to%20find%20restaurants%20near%20to%20your%20location%20or%20anywhere%20else%20for%20free%20&url=https://github.com/rahulmalhotra/Foody&via=rahulcoder&hashtags=androidnanodegree,capstoneproject,udacity,google)
+# 🍔 MERN Food Ordering Website
 
-Foody is an android application which helps you to find restaurants near to your location or anywhere else for free.
+## 📌 Project Description
 
-## Getting Started
+This is a full-stack **Food Ordering Web Application** built using the **MERN Stack** (MongoDB, Express.js, React.js, Node.js).
+Users can browse food items, add them to cart, and place orders online easily.
 
-Foody suggest you nearby restaurants based on your location and cuisine preferences. You can get the location details of each restaurant, it’s rating, average cost for two people, total number of votes, popularity, top cuisines and much more.
+---
 
-You can mark some restaurants favourite, which will be shown in home screen widget and also share the details of any restaurant. It helps the users to find a way to any restaurant from their current location by directing them to google maps.
+## 🚀 Features
 
-### Prerequisites
+* 🔐 User Authentication (Signup / Login)
+* 🍕 Browse Food Menu
+* 🔎 Search & Filter Food Items
+* 🛒 Add to Cart / Remove Items
+* 💳 Checkout & Order Placement
+* 📦 Order History Tracking
+* 🛠️ Admin Panel (Manage Food Items & Orders)
+* 📱 Fully Responsive UI
 
-You need to have basic knowledge of android development to understand this project. Exposure of external libraries used in the android application is a plus. If you want to download the code in your local system, you can do it by the executing the below command or downloading the code directly as a zip file.
+---
 
+## 🏗️ Tech Stack
+
+### Frontend
+
+* React.js
+* CSS / Bootstrap / Tailwind CSS
+
+### Backend
+
+* Node.js
+* Express.js
+
+### Database
+
+* MongoDB
+
+---
+
+## 📂 Project Structure
+
+```id="w1j2k3"
+food-ordering-app/
+│
+├── client/        # React frontend
+├── server/        # Backend (Node + Express)
+├── models/        # MongoDB schemas
+├── routes/        # API routes
+├── controllers/   # Logic
+├── config/        # DB connection
+└── .env           # Environment variables
 ```
-git clone https://github.com/rahulmalhotra/Foody.git
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the Repository
+
+```id="q2w3e4"
+git clone https://github.com/your-username/food-ordering-app.git
+cd food-ordering-app
 ```
 
-### Installing
+### 2️⃣ Install Dependencies
 
-You need to add your own gradle.properties file as the api keys are defined there. There are mainly 3 apis used:-
+#### Backend
 
-1. Zomato API
-2. Google Places API
-3. Admob API
-
-All the api keys are used in the defaultConfig section of [build.gradle](app/build.gradle) file.
-In the [app manifest](app/src/main/AndroidManifest.xml) also, the api keys are used from gradle.properties file.
-
-In your newly created **gradle.properties** file, you can add your api keys in the form of key value pairs.
-For ex :-
-
+```id="a1s2d3"
+cd server
+npm install
 ```
-GOOGLE_API_KEY=abcd123123123abcd
+
+#### Frontend
+
+```id="z9x8c7"
+cd client
+npm install
 ```
-**Foody** is now ready for use.
 
-## Deployment
+---
 
-You can deploy Foody android application directly to your device by installing the apk file. You can run the code in android studio and create an apk yourself or use the apk present in this repository. You can find the apk file [here](app/release/app-release.apk).
+## 🔑 Environment Variables
 
-## Application Screenshots
+Create a `.env` file in **server folder** and add:
 
-### NearBy Restaurants Screen
-<img src="App%20Screenshots/Nearby.png" alt="Nearby" width="40%" />
+```id="env001"
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
 
-### Favorite Restaurants Screen
-<img src="App%20Screenshots/Favorites.png" alt="Favorites" width="40%" />
+---
 
-### Restaurant Detail Screen
-<img src="App%20Screenshots/Restaurant%20Detail.png" alt="Restaurant Detail" width="40%" />
+## ▶️ Run the Application
 
-### Change Location Screen
-<img src="App%20Screenshots/Change%20Location.png" alt="Change Location" width="40%" />
+### Start Backend
 
-### Cuisine Preferences Screen
-<img src="App%20Screenshots/Cuisine%20Preferences.png" alt="Cuisine Preferences" width="40%" />
+```id="run001"
+cd server
+npm start
+```
 
-### Settings Screen
-<img src="App%20Screenshots/Settings.png" alt="Settings" width="40%" />
+### Start Frontend
 
-## Tools and Softwares used
+```id="run002"
+cd client
+npm start
+```
 
-I used only android studio to build this application. You can download android studio for your system using the below link :-
+---
 
-* [Download Android Studio](https://developer.android.com/studio/) - Official IDE for Android Development
+## 🌐 API Endpoints (Sample)
 
-## Capstone Stage 1 Document
+* `POST /api/auth/register` → Register user
+* `POST /api/auth/login` → Login user
+* `GET /api/foods` → Get all food items
+* `POST /api/cart` → Add to cart
+* `POST /api/orders` → Place order
 
-You can find the design document related to this application in this repository [here](Capstone_Stage1.pdf). It consists of the whole design and other information used to build this application.
+---
 
-## Contributing
+## 📸 Screenshots
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on code of conduct and the process for submitting pull requests.
+(Add screenshots of Home, Menu, Cart, Checkout pages)
 
-## Authors
+---
 
-* **Rahul Malhotra** - [@rahulcoder](https://twitter.com/rahulcoder)
+## 🤝 Contributing
 
-## License
+Feel free to fork this repository and contribute.
 
-This project is licensed under the BSD 3-Clause License - see the [LICENSE.md](LICENSE.md) file for details.
+---
+
+## 📄 License
+
+MIT License
+
+---
+
+## 👨‍💻 Author
+
+**Saikam Johnson**
+
+---
